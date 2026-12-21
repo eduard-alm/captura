@@ -4,7 +4,7 @@ import "time"
 
 type Post struct {
 	ID			int64		`json:"id"`
-	UserID		int64		`json:"user_id" gorm:"not null"`
+	UserID		int64		`json:"user_id" gorm:"not null;index"`
 	Species		string		`json:"species" gorm:"not null"`
 	CaughtAt	time.Time	`json:"caught_at" gorm:"not null"`
 	Place 		string		`json:"place" gorm:"not null"`
